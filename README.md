@@ -5,7 +5,6 @@ The system captures faces through a webcam, identifies the student using stored 
 A modern HTML/CSS/JS interface provides a seamless user experience for both students and administrators.
 
 ---
-
 ## 🚀 Overview
 
 Traditional attendance systems are slow, error-prone, and vulnerable to proxy attendance.  
@@ -19,7 +18,6 @@ This project delivers a **secure, fast, and accurate AI-powered solution** that 
 - **Automatic redirect UX after attendance**
 
 The system works locally via XAMPP and is fully scalable for cloud deployment.
-
 ---
 
 ## 🧠 Core Features
@@ -66,8 +64,7 @@ The system works locally via XAMPP and is fully scalable for cloud deployment.
 - **XAMPP** (Apache + MySQL hosting)
 
 ### 📂 Project Structure (generalized)
-```
-/
+```/
 ├─ vendor/
 ├─ uploads/
 ├─ attendance.py
@@ -111,7 +108,6 @@ The system works locally via XAMPP and is fully scalable for cloud deployment.
 ```
 
 ---
-
 ## 🗄️ Database Schema (MySQL)
 
 ### Students Table
